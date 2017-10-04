@@ -28,3 +28,4 @@ Please use the User Story Template to submit user stories and link them here.
 * [[Accessibility | accessibility-user-stories]]
 * [[Administrator | administrator-user-stories]]
 * [[Site Visitor | site-visitor-user-stories]]
+* [[Integration | User-Story:-Integration]]
