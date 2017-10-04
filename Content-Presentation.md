@@ -7,7 +7,7 @@ Requirements<br>
 
 * **Texts**
 
-_The site will use San-Serif font by default for all textual information, it is easy on the eye and very neat looking. _
+_The site will use San-Serif font by default for all textual information, it is easy on the eyes and also is one of the most used web safe fonts.  . _
 
 
 * **Images**
