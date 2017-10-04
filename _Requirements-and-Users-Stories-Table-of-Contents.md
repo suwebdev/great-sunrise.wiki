@@ -13,15 +13,18 @@ Want to contribute? Thanks! Use the [[Requirements Template | requirements-templ
 **Requirements Documents:**
 
 * [[Server Requirements | server-requirements]]
-* [[Navigation | navigation]]
-* [[Content Presentation | content-presentation]]
-* [[Image Galleries | image-galleries]]
-* [[User Profiles | user-profiles]]
-* [[Accessibility | accessibility]]
-* [[Systems Integration | integration]]
-* [[Social Media | social-media]]
+* [[Navigation Requirements | navigation-requirements]]
+* [[Content Presentation Requirements | content-presentation-requirements]]
+* [[Image Galleries Requirements | image-galleries-requirements]]
+* [[User Profiles Requirements | user-profiles-requirements]]
+* [[Accessibility Requirements | accessibility-requirements]]
+* [[Systems Integration Requirements | integration-requirements]]
+* [[Social Media Requirements| social-media-requirements]]
 
 ## User Stories
 Please use the User Story Template to submit user stories and link them here.
 
 * [[View Public Website | user-story:-view-public-website]]
+* [[Accessibility | accessibility-user-stories]]
+* [[Administrator | administrator-user-stories]]
+* [[Site Visitors | site-visitors-user-stories]]
