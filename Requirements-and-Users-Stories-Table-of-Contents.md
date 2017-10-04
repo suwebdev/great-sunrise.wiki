@@ -27,5 +27,6 @@ Please use the User Story Template to submit user stories and link them here.
 * [[View Public Website | user-story:-view-public-website]]
 * [[Accessibility | accessibility-user-stories]]
 * [[Administrator | administrator-user-stories]]
+* [[Images| images-user-stories]]
 * [[Site Visitor | site-visitor-user-stories]]
 * [[Integration | User-Story:-Integration]]
