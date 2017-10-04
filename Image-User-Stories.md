@@ -1,0 +1,29 @@
+User Story: View Image Galleries
+Story: As a user, I want to go to a page that has all the images in one place, so that I can click on any and it takes me to that poem.
+Estimated Size: md
+Acceptance Criteria:
+•	User can navigate to a page within the site that has a gallery of all the images used for poem.
+•	User can click the images that will take them to that poem.
+•	The images will also have to names with them.
+
+User Story: View larger images
+Story: As a user, I want to be able to click on smaller images, so that when I click on them they can be view as a larger image.
+Estimated Size: md
+Acceptance Criteria:
+•	User can click on images to make them larger.
+•	Images that are thumbnail size will have larger view available.
+
+User Story: Control over images
+Story: As a user, I would like to see the moving images to have control, so that I can pause on images or go back to one.
+Estimated Size: md
+Acceptance Criteria:
+•	User can navigate between images on a carousel.
+•	Carousels will have next/previous and play/pause buttons.
+
+User Story: Use of screen readers
+Story: As a user with accessibility concern, I want to be able to use my screen reader, so that it will tell me what images are present.
+Estimated Size: md
+Acceptance Criteria:
+•	User can use their screen reader with images properly.
+•	Each image will have alt tags to identify them.
+•	Each image will have the proper caption and description.
