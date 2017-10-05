@@ -58,3 +58,12 @@ In order to meet the WCAG2.0 AA rating we shall use the following color guidelin
 * Provide links to transcripts of any and all spoken audio located near the audio source
 * Provide embedded captions to any and all spoken audio in video or presentation
 
+**Story 8:** As a screen-reader user, I want to be able to know what each form label is for each form field so I can enter the correct information in the correct field within the form.
+
+**Estimated Size:** med
+
+**Acceptance Criteria:**
+
+* Labels shall be provided to identify all form controls, including text fields, checkboxes, radio buttons, and drop-down menus.
+* `label` elements shall be used to associate text with the corresponding form elements. The `for` attribute of the label must accurately match the `id` of the form control.
+
