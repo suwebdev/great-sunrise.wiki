@@ -38,3 +38,14 @@
 **Acceptance Criteria:**
 * Alt tags shall be used for all images with simple, short descriptions that do not interfere with similar text that appears on the page.
 * Alt tags are to be left blank if proper image context is written near the image (ex: alt=“”)
+---
+**Story 6:** As a visually-impaired user who cannot see colors, I want to be able to locate all links so that I am able to navigate the site effectively.
+
+**Estimated Size:** med
+
+**Acceptance Criteria:** 
+In order to meet the WCAG2.0 AA rating we shall use the following color guidelines:
+
+* A 3:1 contrast between the link text color and the surrounding non-link text color.
+* A 4.5:1 contrast between the link text color and the background.
+* A 4.5:1 contrast between the non-link text color and the background.
