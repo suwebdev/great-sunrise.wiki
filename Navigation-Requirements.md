@@ -4,3 +4,4 @@ Navigation Updates for new design<br>
 Requirements<br>
 •	Change to only have 5 items in Navigation + Search<br>
 •	Change to ‘Classics’, ‘Latest’, ’Authors’, ‘Events', 'Contact'
+•       Put the search bar on the top right of the page. Also, make bigger so users can see it easily.     
