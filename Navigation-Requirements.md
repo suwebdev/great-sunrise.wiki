@@ -3,4 +3,4 @@ Description:<br>
 Navigation Updates for new design<br>
 Requirements<br>
 •	Change to only have 4 items in Navigation + Search<br>
-•	Change to ‘Classics’, ‘Latest’, ’Authors’, ‘Contact’
+•	Change to ‘Classics’, ‘Latest’, ’Authors’, ‘Events' 
