@@ -49,3 +49,12 @@ In order to meet the WCAG2.0 AA rating we shall use the following color guidelin
 * A 3:1 contrast between the link text color and the surrounding non-link text color.
 * A 4.5:1 contrast between the link text color and the background.
 * A 4.5:1 contrast between the non-link text color and the background.
+
+**Story 7:** As hearing-impaired user, I want to have access to any and all transcripts of spoken audio so no information is missed.
+
+**Estimated Size:** large
+
+**Acceptance Criteria:**
+* Provide links to transcripts of any and all spoken audio located near the audio source
+* Provide embedded captions to any and all spoken audio in video or presentation
+
