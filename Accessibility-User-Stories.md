@@ -30,3 +30,11 @@
 **Acceptance Criteria:**
 * User is able to use the Command + and Command - keys on their keyboard to enlarge or shrink content on the page.
 * The page will adjust layout and content appropriately to present the user based on size they have zoomed in on.
+---
+**Story 5:** As a screen-reader user, I want to be able to hear the text equivalent for each image that conveys information about the image.
+
+**Estimated Size:** med
+
+**Acceptance Criteria:**
+* Alt tags shall be used for all images with simple, short descriptions that do not interfere with similar text that appears on the page.
+* Alt tags are to be left blank if proper image context is written near the image (ex: alt=“”)
