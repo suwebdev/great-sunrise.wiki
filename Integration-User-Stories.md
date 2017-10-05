@@ -1,6 +1,6 @@
 **Story:** As a site administrator, I want to access monthly user traffic reports in order to track site performance and reach.  
 
-**Estimated Size:** 4 (low priority, post-build)  
+**Estimated Size:** md 
 
 **Acceptance Criteria:**
 * Google Analytics script installed in site code.
@@ -12,7 +12,7 @@
 
 **Story:** As a user, I want to login to PDG Poetry Online utilizing Facebook credentials so I can easily access and share content via my Facebook profile.  
 
-**Estimated Size:** 3 (high priority)  
+**Estimated Size:** lg
 
 **Acceptance Criteria:**
 * Facebook login system integrated with PDG Poetry Online. 
@@ -23,7 +23,7 @@
 
 **Story:** As a site administrator, I want to access user acquisition data to establish what destinations PDG Poetry is attracting from.  
 
-**Estimated Size:** 2 (low priority; post-build)  
+**Estimated Size:** sm 
 
 **Acceptance Criteria:**
 * Google Analytics script installed in site code.
@@ -33,7 +33,7 @@
 
 **Story:** As a user, I want to be able to be a monetary sponsor (donate) of PDG Poetry Online to support the site and efforts of writers and artists.  
 
-**Estimated Size:** 3 (low priority)  
+**Estimated Size:** sm  
 
 **Acceptance Criteria:**
 * PayPal donate portal accessible by users, either by login or via guest access.
@@ -44,7 +44,7 @@
 
 **Story:** As a user I want to be able to search and find the result for PDG Poetry Online via a common web browser so that I can easily access awesome poetry and photos.  
 
-**Estimated Size:** 1 (medium priority)  
+**Estimated Size:** md
 
 **Acceptance Criteria:**  
 * Successful browser search for PDG Poetry Online
@@ -53,7 +53,7 @@
 
 **Story:** As a user, I want to share a poem via Twitter so I can share good poetry with the Twittersphere. 
  
-**Estimated Size:** 3 (low priority)  
+**Estimated Size:** md
 
 **Acceptance Criteria:**
 * Twitter share button available to user via poem page. 
