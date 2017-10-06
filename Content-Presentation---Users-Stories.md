@@ -4,7 +4,7 @@
 
 **Acceptance Criteria**:
 
-•	Embedded html code can be pasted directly 
+•	Embedded html code can be pasted directly inside text box 
 
 •	Video appears under poetry post after pasting code and submitting 
 
