@@ -4,7 +4,9 @@ Estimated Size: md
 Acceptance Criteria:
 
 •	Embedded html code can be pasted directly 
+
 •	Video appears under poetry post after pasting code and submitting 
+
 •	Edit button under video to change or delete video 
 
 
