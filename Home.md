@@ -8,6 +8,6 @@ The purpose of this project is to create an engaging online archive of poetry an
 ## Quick Links to Production Documents
 
 * [[PDG Poetry Product Workflow | pdg-poetry-product-workflow]]
-* [[Requirements | requirements]]
+* [[Requirements and User Stories Table of Contents | requirements-and-user-stories-table-of-contents]]
 
 Please explore all of the pages in this Wiki to review all of the information available about this project.
