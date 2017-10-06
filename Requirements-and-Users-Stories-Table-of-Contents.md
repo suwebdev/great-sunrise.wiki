@@ -30,3 +30,4 @@ Please use the User Story Template to submit user stories and link them here.
 * [[Images| images-user-stories]]
 * [[Site Visitor | site-visitor-user-stories]]
 * [[Integration | Integration-User-Stories]]
+* [[Navigation | navigation-user-stories]]
