@@ -29,4 +29,4 @@ Please use the User Story Template to submit user stories and link them here.
 * [[Administrator | administrator-user-stories]]
 * [[Images| images-user-stories]]
 * [[Site Visitor | site-visitor-user-stories]]
-* [[Integration | User-Story:-Integration]]
+* [[Integration | Integration-User-Stories]]
