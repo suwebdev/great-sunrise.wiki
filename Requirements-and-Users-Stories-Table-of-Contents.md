@@ -32,3 +32,4 @@ Please use the User Story Template to submit user stories and link them here.
 * [[Integration | Integration-User-Stories]]
 * [[Navigation | navigation-user-stories]]
 * [[Content Presentation | Content-Presentation---Users-Stories]]
+* [[Social Media | Social-Media-User-Stories]]
