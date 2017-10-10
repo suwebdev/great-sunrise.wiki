@@ -2,7 +2,8 @@
 [User story]
 
 ## Size
-**GROUP Estimate:**  
+**Team Estimate:**  
+
 **Bill's Estimate:**  
 **Cassie's Estimate:**  
 **Kim's Estimate:**  
@@ -13,7 +14,8 @@
 [User story]
 
 ## Size
-**GROUP Estimate:**  
+**Team Estimate:**  
+
 **Cassie's Estimate:**  
 **Bill's Estimate:**  
 **Kim's Estimate:**  
@@ -24,7 +26,8 @@
 [User story]
 
 ## Size
-**GROUP Estimate:**  
+**Team Estimate:**  
+
 **Kim's Estimate:**  
 **Cassie's Estimate:**  
 **Bill's Estimate:**  
