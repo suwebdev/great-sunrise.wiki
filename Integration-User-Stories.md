@@ -1,3 +1,15 @@
+
+**Story:** As a user, I want to share a poem via Twitter so I can share good poetry with the Twittersphere. 
+ 
+**Estimated Size:** md
+
+**Acceptance Criteria:**
+* Twitter share button available to user via poem page. 
+* Twitter login prompt available upon click (if user not currently logged in).
+* Successful share of poem via Twitter. 
+
+***
+
 **Story:** As a site administrator, I want to access monthly user traffic reports in order to track site performance and reach.  
 
 **Estimated Size:** md 
@@ -51,14 +63,6 @@
 
 ***
 
-**Story:** As a user, I want to share a poem via Twitter so I can share good poetry with the Twittersphere. 
- 
-**Estimated Size:** md
-
-**Acceptance Criteria:**
-* Twitter share button available to user via poem page. 
-* Twitter login prompt available upon click (if user not currently logged in).
-* Successful share of poem via Twitter. 
 
 
 
