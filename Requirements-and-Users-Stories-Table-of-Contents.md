@@ -33,3 +33,8 @@ Please use the User Story Template to submit user stories and link them here.
 * [[Navigation | navigation-user-stories]]
 * [[Content Presentation | Content-Presentation---Users-Stories]]
 * [[Social Media | Social-Media-User-Stories]]
+
+## Size Estimates
+
+* [[Adan & Matt | Adan-&-Matt's-Estimates]]
+* [[Cassie, Bill & Kim | Cassie,-Bill-&-Kim's-Estimates]]
