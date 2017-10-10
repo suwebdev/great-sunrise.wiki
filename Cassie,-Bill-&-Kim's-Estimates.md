@@ -2,10 +2,10 @@
 [User story]
 
 ## Size
-**GROUP Estimate:**
-**Bill's Estimate:**
-**Cassie's Estimate:**
-**Kim's Estimate:**
+**GROUP Estimate:**  
+**Bill's Estimate:**  
+**Cassie's Estimate:**  
+**Kim's Estimate:**  
 
 ***
 
@@ -13,10 +13,10 @@
 [User story]
 
 ## Size
-**GROUP Estimate:**
-**Cassie's Estimate:**
-**Bill's Estimate:**
-**Kim's Estimate:**
+**GROUP Estimate:**  
+**Cassie's Estimate:**  
+**Bill's Estimate:**  
+**Kim's Estimate:**  
 
 ***
 
@@ -24,7 +24,7 @@
 [User story]
 
 ## Size
-**GROUP Estimate:**
-**Kim's Estimate:**
-**Cassie's Estimate:**
-**Bill's Estimate:**
+**GROUP Estimate:**  
+**Kim's Estimate:**  
+**Cassie's Estimate:**  
+**Bill's Estimate:**  
