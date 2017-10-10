@@ -62,7 +62,7 @@ Navigation User Stories
 3. As a user I want to find authors to read more about them and find other poems by them.
 **Size:**
 4. As an author I want to search for poems to get inspiration
-**Size**
+**Size:**
 ---
 Site Visitor User Stories
 1. As a visitor to the site, I want to be able to view poems so that I can be exposed to new poets.
