@@ -29,7 +29,7 @@ As a user, I want to share a poem via Twitter so I can share good poetry with th
 ## Size
 **Team Estimate:**  
 
-**Kim's Estimate: sm**  
+**Kim's Estimate:** sm  
 **Cassie's Estimate:**  
 **Bill's Estimate:** 
 
@@ -38,6 +38,6 @@ As a user, I want to be able to be a monetary sponsor (donate) of PDG Poetry Onl
 ## Size
 **Team Estimate:**  
 
-**Kim's Estimate: sm**  
+**Kim's Estimate:** sm  
 **Cassie's Estimate:**  
 **Bill's Estimate:**  
