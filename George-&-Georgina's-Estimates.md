@@ -1,4 +1,4 @@
-Images User Stories (George)
+**Images User Stories (George)**
 
 Story: As a user, I want to go to a page that has all the images in one place, so that I can click on any and it takes me to that poem.
 
@@ -41,7 +41,8 @@ George's Estimate:
 Georgina's Estimate:
 
 
-Social Media User Stories (Georgina)
+
+**Social Media User Stories (Georgina**)
 
 Story: As a User, I want to post to Facebook, so that I can share poetry with my friends.
 
