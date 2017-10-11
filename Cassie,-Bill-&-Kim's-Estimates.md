@@ -18,16 +18,16 @@ As a user, I want to click on a link in the navigation to see local upcoming eve
 
 **Cassie's Estimate:** sm  
 **Bill's Estimate:**  
-**Kim's Estimate:**  
+**Kim's Estimate:** sm   
 
 As a user, I want to find authors via the search bar to read more about them and find other poems by them.
 
 ## Size
 **Team Estimate:**  
 
-**Cassie's Estimate:** sm    
+**Cassie's Estimate:** sm      
 **Bill's Estimate:**  
-**Kim's Estimate:**
+**Kim's Estimate:** md  
 
 ***
 
@@ -39,7 +39,7 @@ As a user, I want to share a poem via Twitter so I can share good poetry with th
 **Team Estimate:**  
 
 **Kim's Estimate:** sm  
-**Cassie's Estimate:** md 
+**Cassie's Estimate:** md   
 **Bill's Estimate:** 
 
 As a user, I want to be able to be a monetary sponsor (donate) of PDG Poetry Online to support the site and efforts of writers and artists.
