@@ -31,7 +31,7 @@
 * User is able to use the Command + and Command - keys on their keyboard to enlarge or shrink content on the page.
 * The page will adjust layout and content appropriately to present the user based on size they have zoomed in on.
 ---
-**Story 5:** As a screen-reader user, I want to be able to hear the text equivalent for each image that conveys information about the image.
+**Story 5:** As a JAWS from Freedom Scientific screen-reader user, I want to be able to hear the text equivalent for each image that conveys information about the image.
 
 **Estimated Size:** med
 
@@ -58,7 +58,7 @@ In order to meet the WCAG2.0 AA rating we shall use the following color guidelin
 * Provide links to transcripts of any and all spoken audio located near the audio source
 * Provide embedded captions to any and all spoken audio in video or presentation
 
-**Story 8:** As a screen-reader user, I want to be able to know what each form label is for each form field so I can enter the correct information in the correct field within the form.
+**Story 8:** As a JAWS from Freedom Scientific screen-reader user, I want to be able to know what each form label is for each form field so I can enter the correct information in the correct field within the form.
 
 **Estimated Size:** med
 
