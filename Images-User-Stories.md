@@ -1,16 +1,15 @@
 **User Story: View Image Galleries**
 
-Story: As a user, I want to go to a page that has all the images in one place, so that I can click on any and it takes me to that poem.
+Story: As a user, I want to go to a page that has all the images of the poems in one place, so that I can see them all at once.
 
 Estimated Size: md
-
 Acceptance Criteria:
 
-•	User can navigate to a page within the site that has a gallery of all the images used for poem.
+•	User can navigate to a page within the site that has a gallery of all the images used for poems.
 
-•	User can click the images that will take them to that poem.
+•	The images will also have to names of the poems and authors with them.
 
-•	The images will also have to names with them.
+•	The images displayed will be the 25 most recent poems.
 
 **User Story: View larger images**
 
