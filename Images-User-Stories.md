@@ -20,11 +20,9 @@ Estimated Size: md
 
 Acceptance Criteria:
 
-•	User can navigate to a page within the site that has a gallery of all the images used for poems.
+•	Each poem will be clickable.
 
-•	The images will also have to names of the poems and authors with them.
-
-•	The images displayed will be the 25 most recent poems.
+•	It will navigate to that poems page.
 
 
 **User Story: View larger images**
@@ -48,8 +46,7 @@ Estimated Size: md
 
 Acceptance Criteria:
 
-•	User can use their screen reader with images properly.
 
 •	Each image will have alt tags to identify them.
 
-•	Each image will have the proper caption and description.
+•	Each image will  use best practice for caption and description.
