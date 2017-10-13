@@ -3,6 +3,7 @@
 Story: As a user, I want to go to a page that has all the images of the poems in one place, so that I can see them all at once.
 
 Estimated Size: md
+
 Acceptance Criteria:
 
 •	User can navigate to a page within the site that has a gallery of all the images used for poems.
@@ -10,6 +11,19 @@ Acceptance Criteria:
 •	The images will also have to names of the poems and authors with them.
 
 •	The images displayed will be the 25 most recent poems.
+
+Story: As a user, I want to go to a page that has all the images of the poems in one place, so that I can see them all at once.
+
+Estimated Size: md
+
+Acceptance Criteria:
+
+•	User can navigate to a page within the site that has a gallery of all the images used for poems.
+
+•	The images will also have to names of the poems and authors with them.
+
+•	The images displayed will be the 25 most recent poems.
+
 
 **User Story: View larger images**
 
