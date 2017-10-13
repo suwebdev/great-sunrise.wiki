@@ -39,17 +39,6 @@ Acceptance Criteria:
 
 •	Images that are thumbnail size will have larger view available.
 
-**User Story: Control over images**
-
-Story: As a user, I would like to see the moving images to have control, so that I can pause on images or go back to one.
-
-Estimated Size: md
-
-Acceptance Criteria:
-
-•	User can navigate between images on a carousel.
-
-•	Carousels will have next/previous and play/pause buttons.
 
 **User Story: Use of screen readers**
 
