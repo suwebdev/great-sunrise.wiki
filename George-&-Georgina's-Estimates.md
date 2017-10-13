@@ -73,25 +73,3 @@ George's Estimate:
 Georgina's Estimate:
 
 ---
-
-**Story:** As a User, I want to follow PDG Poetry Project, so that I can receive updates on new poetry.
-
-**Size**
-
-Team Estimate:
-
-George's Estimate:
- 
-Georgina's Estimate:
-
----
-
-**Story:** As a User, I want to contribute/share a poem to PDG Poetry Project, so that I can enlighten others.
-
-**Size**
-
-Team Estimate:
-
-George's Estimate: 
-
-Georgina's Estimate:
