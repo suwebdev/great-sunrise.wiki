@@ -1,7 +1,7 @@
 
 **Story:** As a user, I want to share a poem via Twitter so I can share good poetry with the Twittersphere. 
  
-**Estimated Size:** md
+**Estimated Size:** md (Estimation based on 3-5 days of work needed to integrate Twitter API, including generation of user key, integration into PDG architecture/code, and generation of interface design)
 
 **Acceptance Criteria:**
 * Twitter share button available to user via poem page. 
@@ -12,7 +12,7 @@
 
 **Story:** As a user, I want to be able to be a monetary sponsor (donate) of PDG Poetry Online to support the site and efforts of writers and artists.  
 
-**Estimated Size:** md  
+**Estimated Size:** md  (Estimation based on 3-5 days of work needed to integrate PayPal donation button via PayPal API. Includes development of interface (button design and possible donation page design if does not redirect to PayPal site), generation of API user key, and integration into site architecture/code.
 
 **Acceptance Criteria:**
 * PayPal donate portal accessible by users, either by login or via guest access.
