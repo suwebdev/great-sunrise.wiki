@@ -22,18 +22,6 @@ George's Estimate:
  
 Georgina's Estimate:
 
----
-
-**Story:** As a user, I would like to see the moving images to have control, so that I can pause on images or go back to one.
-
-**Size**
-
-Team Estimate:
-
-George's Estimate:
- 
-Georgina's Estimate:
-
 
 ---
 
