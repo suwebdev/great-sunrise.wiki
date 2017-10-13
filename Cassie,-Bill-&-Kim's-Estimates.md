@@ -6,7 +6,17 @@ As a JAWS from Freedom Scientific screen-reader user, I want to be able to hear 
 
 **Bill's Estimate:**  
 **Cassie's Estimate:**  
+**Kim's Estimate:**
+
+ As a visually-impaired user who cannot see colors, I want to be able to locate all links so that I am able to navigate the site effectively.
+
+## Size
+**Team Estimate:**  
+
+**Bill's Estimate:**  
+**Cassie's Estimate:**  
 **Kim's Estimate:**  
+  
 
 ***
 
