@@ -4,11 +4,11 @@
 
 **Size**
 
-Team Estimate:
+Team Estimate: md
 
 George's Estimate: sm
  
-Georgina's Estimate:
+Georgina's Estimate: md
 
 ---
 
@@ -17,11 +17,11 @@ Georgina's Estimate:
 
 **Size**
 
-Team Estimate:
+Team Estimate: md
 
 George's Estimate: md
  
-Georgina's Estimate:
+Georgina's Estimate: md
 
 
 ---
@@ -32,11 +32,11 @@ Georgina's Estimate:
 
 **Size**
 
-Team Estimate:
+Team Estimate: md
 
 George's Estimate: md
  
-Georgina's Estimate:
+Georgina's Estimate: md
 
 ---
 
@@ -44,10 +44,10 @@ Georgina's Estimate:
 
 **Size**
 
-Team Estimate:
+Team Estimate: md
 
 George's Estimate: md
 
-Georgina's Estimate:
+Georgina's Estimate: md
 
 ---
