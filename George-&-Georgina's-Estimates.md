@@ -1,24 +1,25 @@
 # Images User Stories (George)
 
-**Story:** As a user, I want to go to a page that has all the images in one place, so that I can click on any and it takes me to that poem.
+**Story:** As a user, I want to go to a page that has all the images of the poems in one place, so that I can see them all at once.
 
 **Size**
 
 Team Estimate:
 
-George's Estimate:
+George's Estimate: sm
  
 Georgina's Estimate:
 
 ---
 
-**Story:** As a user, I want to be able to click on smaller images, so that when I click on them they can be view as a larger image.
+**Story:** As a user, I want to be able to have the image page with all the poems clickable, so that I can navigate to any poem.
+
 
 **Size**
 
 Team Estimate:
 
-George's Estimate:
+George's Estimate: md
  
 Georgina's Estimate:
 
@@ -33,7 +34,7 @@ Georgina's Estimate:
 
 Team Estimate:
 
-George's Estimate:
+George's Estimate: md
  
 Georgina's Estimate:
 
@@ -45,7 +46,7 @@ Georgina's Estimate:
 
 Team Estimate:
 
-George's Estimate:
+George's Estimate: md
 
 Georgina's Estimate:
 
