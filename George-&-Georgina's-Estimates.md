@@ -34,17 +34,6 @@ George's Estimate:
  
 Georgina's Estimate:
 
----
-
-**Story:** As a user with accessibility concern, I want to be able to use my screen reader, so that it will tell me what images are present.
-
-**Size**
-
-Team Estimate:
-
-George's Estimate:
- 
-Georgina's Estimate:
 
 ---
 
