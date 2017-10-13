@@ -6,7 +6,7 @@ Estimated Size: md
 
 Acceptance Criteria:
 
-•	User can navigate to a page within the site that has a gallery of all the images used for poems.
+•	User can navigate to a page within the site that has a gallery of the images used for poems.
 
 •	The images will also have to names of the poems and authors with them.
 
