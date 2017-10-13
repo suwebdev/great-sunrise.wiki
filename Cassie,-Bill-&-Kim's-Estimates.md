@@ -5,6 +5,7 @@ As a JAWS from Freedom Scientific screen-reader user, I want to be able to hear 
 **Team Estimate:**  
 
 **Bill's Estimate:** md
+
 **Cassie's Estimate:**  
 **Kim's Estimate:**
 
