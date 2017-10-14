@@ -24,7 +24,7 @@ As a JAWS from Freedom Scientific screen-reader user, I want to be able to hear 
 As a user, I want to click on a link in the navigation to see local upcoming events so that I can stay active in the community and go to events.
 
 ## Size: 
-**Team Estimate:**  
+**Team Estimate:**  sm (Estimated to take approximately 1-3 days to created navigation links within PDG Poetry to external agencies who run events)  
 
 **Cassie's Estimate:** sm  
 **Bill's Estimate:** sm  
@@ -33,7 +33,7 @@ As a user, I want to click on a link in the navigation to see local upcoming eve
 As a user, I want to find authors via the search bar to read more about them and find other poems by them.
 
 ## Size
-**Team Estimate:**  
+**Team Estimate:**  md (Estimated to take 3-5 days to design, develop and test search bar for PDG Poetry data).
 
 **Cassie's Estimate:** sm      
 **Bill's Estimate:** md   
@@ -46,7 +46,7 @@ As a user, I want to find authors via the search bar to read more about them and
 As a user, I want to share a poem via Twitter so I can share good poetry with the Twittersphere.
 
 ## Size
-**Team Estimate:**  
+**Team Estimate:**  md (Estimated to take 3-5 days to generate API key, design and develop interface for Twitter integration, and integrate API. Will also need to test integration, but this can be done simultaneously step by step and then very easily once integration is complete).
 
 **Kim's Estimate:** sm  
 **Cassie's Estimate:** md   
@@ -55,7 +55,7 @@ As a user, I want to share a poem via Twitter so I can share good poetry with th
 As a user, I want to be able to be a monetary sponsor (donate) of PDG Poetry Online to support the site and efforts of writers and artists.
 
 ## Size
-**Team Estimate:**  
+**Team Estimate:**  sm (Estimated to take 1-3 days to integrate PayPal API into PDG Poetry site. Will only need to generate link on site as users will be routed to PayPal site for donation. Testing should be considered)
 
 **Kim's Estimate:** sm  
 **Cassie's Estimate:** sm  
