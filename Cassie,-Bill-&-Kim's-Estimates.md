@@ -36,7 +36,7 @@ As a user, I want to find authors via the search bar to read more about them and
 **Team Estimate:**  
 
 **Cassie's Estimate:** sm      
-**Bill's Estimate:** md . 
+**Bill's Estimate:** md   
 **Kim's Estimate:** md  
 
 ***
