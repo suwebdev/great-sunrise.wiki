@@ -50,7 +50,7 @@ As a user, I want to share a poem via Twitter so I can share good poetry with th
 
 **Kim's Estimate:** sm  
 **Cassie's Estimate:** md   
-**Bill's Estimate:** md . 
+**Bill's Estimate:** md  
 
 As a user, I want to be able to be a monetary sponsor (donate) of PDG Poetry Online to support the site and efforts of writers and artists.
 
@@ -59,4 +59,4 @@ As a user, I want to be able to be a monetary sponsor (donate) of PDG Poetry Onl
 
 **Kim's Estimate:** sm  
 **Cassie's Estimate:** sm  
-**Bill's Estimate:** sm . 
+**Bill's Estimate:** sm  
