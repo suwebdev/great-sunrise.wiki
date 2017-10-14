@@ -4,18 +4,18 @@ As a JAWS from Freedom Scientific screen-reader user, I want to be able to hear 
 ## Size
 **Team Estimate:**  
 
-**Bill's Estimate:** md  
+**Bill's Estimate:** md
 **Cassie's Estimate:**  
-**Kim's Estimate:** md  
+**Kim's Estimate:**
 
-As a visually-impaired user who cannot see colors, I want to be able to locate all links so that I am able to navigate the site effectively.
+ As a visually-impaired user who cannot see colors, I want to be able to locate all links so that I am able to navigate the site effectively.
 
 ## Size
 **Team Estimate:**  
 
-**Bill's Estimate:** md  
+**Bill's Estimate:** md
 **Cassie's Estimate:**  
-**Kim's Estimate:** md    
+**Kim's Estimate:**  
   
 
 ***
@@ -24,20 +24,20 @@ As a visually-impaired user who cannot see colors, I want to be able to locate a
 As a user, I want to click on a link in the navigation to see local upcoming events so that I can stay active in the community and go to events.
 
 ## Size: 
-**Team Estimate:** sm  (placement of link on website to local agency with events will require approximately 1 business day to complete per standard development of site).   
+**Team Estimate:**  
 
-**Cassie's Estimate:** sm    
-**Bill's Estimate:** sm  
-**Kim's Estimate:** sm     
+**Cassie's Estimate:** sm  
+**Bill's Estimate:** sm
+**Kim's Estimate:** sm   
 
 As a user, I want to find authors via the search bar to read more about them and find other poems by them.
 
 ## Size
 **Team Estimate:**  
 
-**Cassie's Estimate:** sm        
-**Bill's Estimate:**  
-**Kim's Estimate:** md    
+**Cassie's Estimate:** sm      
+**Bill's Estimate:** md . 
+**Kim's Estimate:** md  
 
 ***
 
@@ -48,15 +48,15 @@ As a user, I want to share a poem via Twitter so I can share good poetry with th
 ## Size
 **Team Estimate:**  
 
-**Kim's Estimate:** sm    
-**Cassie's Estimate:** md     
-**Bill's Estimate:** 
+**Kim's Estimate:** sm  
+**Cassie's Estimate:** md   
+**Bill's Estimate:** md . 
 
 As a user, I want to be able to be a monetary sponsor (donate) of PDG Poetry Online to support the site and efforts of writers and artists.
 
 ## Size
 **Team Estimate:**  
 
-**Kim's Estimate:** sm    
-**Cassie's Estimate:** sm    
-**Bill's Estimate:**  
+**Kim's Estimate:** sm  
+**Cassie's Estimate:** sm  
+**Bill's Estimate:** sm . 
