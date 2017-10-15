@@ -1,5 +1,5 @@
 # Accessibility User Stories (Bill)
-As a JAWS from Freedom Scientific screen-reader user, I want to be able to hear the text equivalent for each image that conveys information about the image
+As a JAWS from Freedom Scientific screen-reader user, I want to be able to hear the text equivalent for each image that conveys information about the image.
 
 ## Size
 **Team Estimate:**  
