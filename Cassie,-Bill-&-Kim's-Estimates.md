@@ -2,7 +2,7 @@
 As a JAWS (Windows) from Freedom Scientific and VoiceOver (OSX) screen-reader user, I want to be able to hear the text equivalent for each image that conveys information about the image.
 
 ## Size
-**Team Estimate:** md (Estimated to take 3-5 days to ensure that the screen reading software for Jaws(Windows) and VoiceOver (OSX) screen-readers are properly configured. Common problems such as missing alt attributes and forms that are not properly labeled must be taken into account before the site goes live to ensure accessibility to visually impaired users.)
+**Team Estimate:** md (Estimated to take 3-5 days to ensure that the screen reading software for Jaws(Windows) and VoiceOver (OSX) screen-readers are properly configured. Common problems such as missing alt attributes and forms that are not properly labeled must be taken into account before the site goes live to ensure accessibility for visually impaired users.)
  
 
 **Bill's Estimate:** md   
