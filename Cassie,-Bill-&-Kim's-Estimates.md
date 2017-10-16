@@ -6,7 +6,7 @@ As a JAWS (Windows) from Freedom Scientific and VoiceOver (OSX) screen-reader us
  
 
 **Bill's Estimate:** md   
-**Cassie's Estimate:**  
+**Cassie's Estimate:** md   
 **Kim's Estimate:** md  
 
  As a visually-impaired user who cannot see colors, I want to be able to locate all links so that I am able to navigate the site effectively.
@@ -15,7 +15,7 @@ As a JAWS (Windows) from Freedom Scientific and VoiceOver (OSX) screen-reader us
 **Team Estimate:** md (Estimated to take 3-5 days to ensure contrast ratios for link text colors and non-link text colors in order to meet specifications suggested by WCAG2.0 AA. Additionally, contrast between link text color and the background as well as non-link text color and background need to follow similar guidelines to ensure accessibilty for all visually impaired users.)
 
 **Bill's Estimate:** md   
-**Cassie's Estimate:**  
+**Cassie's Estimate:** md   
 **Kim's Estimate:** md  
   
 
@@ -25,7 +25,7 @@ As a JAWS (Windows) from Freedom Scientific and VoiceOver (OSX) screen-reader us
 As a user, I want to click on a link in the navigation to see local upcoming events so that I can stay active in the community and go to events.
 
 ## Size: 
-**Team Estimate:**  sm (Estimated to take approximately 1-3 days to created navigation links within PDG Poetry to external agencies who run events)  
+**Team Estimate:**  sm (Estimated to take approximately 1-3 days to create navigation links within PDG Poetry to another page within the site that will give a synopsis of current events. The layout will be in a google calendar for easy additions of events.)  
 
 **Cassie's Estimate:** sm  
 **Bill's Estimate:** sm  
