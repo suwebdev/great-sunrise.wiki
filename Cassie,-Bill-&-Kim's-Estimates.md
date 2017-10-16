@@ -12,7 +12,7 @@ As a JAWS (Windows) from Freedom Scientific and VoiceOver (OSX) screen-reader us
  As a visually-impaired user who cannot see colors, I want to be able to locate all links so that I am able to navigate the site effectively.
 
 ## Size
-**Team Estimate:**  
+**Team Estimate:** md (Estimated to take 3-5 days to ensure contrast ratios for link text colors and non-link text colors in order to meet specifications suggested by WCAG2.0 AA. Additionally, contrast between link text color and the background as well as non-link text color and background need to follow similar guidelines to ensure accessibilty for all visually impaired users.)
 
 **Bill's Estimate:** md   
 **Cassie's Estimate:**  
